@@ -1,0 +1,6 @@
+{
+  "name": "TRACEN",
+  "description": "AI-powered software update intelligence and post-release issue detection platform monitoring apps, video games, and desktop software.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
